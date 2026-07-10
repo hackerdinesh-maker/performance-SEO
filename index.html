@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Performance, SEO & Code Quality</title>
+
+<meta name="description" content="Performance, SEO and Code Quality Demo Project">
+<meta name="keywords" content="HTML,CSS,JavaScript,SEO,Performance">
+<meta name="author" content="Your Name">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f8fb;
+color:#333;
+}
+
+header{
+background:#006d77;
+color:white;
+padding:20px;
+position:sticky;
+top:0;
+z-index:1000;
+animation:slideDown 1s;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:.4s;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(to right,#0f766e,#14b8a6);
+color:white;
+animation:fadeIn 2s;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:15px;
+animation:moveUp 1.5s;
+}
+
+.hero p{
+font-size:20px;
+width:70%;
+}
+
+.btn{
+margin-top:25px;
+padding:15px 30px;
+background:white;
+color:#006d77;
+font-weight:bold;
+border:none;
+border-radius:30px;
+cursor:pointer;
+transition:.4s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+background:yellow;
+}
+
+section{
+padding:70px 10%;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+color:#006d77;
+}
+
+.about p{
+text-align:center;
+font-size:18px;
+line-height:1.8;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+transition:.5s;
+animation:fadeIn 2s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#006d77;
+}
+
+.performance{
+background:#006d77;
+color:white;
+}
+
+.performance ul{
+font-size:18px;
+line-height:2;
+}
+
+.contact{
+text-align:center;
+}
+
+input,textarea{
+width:80%;
+padding:12px;
+margin:10px;
+border-radius:8px;
+border:1px solid gray;
+}
+
+button{
+padding:12px 30px;
+background:#006d77;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+button:hover{
+background:#014f55;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.floating{
+animation:float 3s infinite ease-in-out;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+@keyframes slideDown{
+from{
+transform:translateY(-100%);
+}
+to{
+transform:translateY(0);
+}
+}
+
+@keyframes moveUp{
+from{
+transform:translateY(50px);
+opacity:0;
+}
+to{
+transform:translateY(0);
+opacity:1;
+}
+}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-15px);
+}
+100%{
+transform:translateY(0);
+}
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:35px;
+}
+
+.hero p{
+width:90%;
+font-size:18px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<a href="#">Home</a>
+
+<a href="#about">About</a>
+
+<a href="#features">Features</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1 class="floating">Performance, SEO & Code Quality</h1>
+
+<p>
+Build fast, responsive, and search-engine-friendly websites using modern HTML, CSS, and JavaScript.
+</p>
+
+<button class="btn" onclick="showMessage()">Explore More</button>
+
+</section>
+
+<section id="about" class="about">
+
+<h2>About This Project</h2>
+
+<p>
+
+This project demonstrates best practices for modern web development including
+responsive layouts, semantic HTML, SEO optimization, CSS animations,
+clean code structure, accessibility, and performance optimization.
+
+</p>
+
+</section>
+
+<section id="features">
+
+<h2>Project Features</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>⚡ Performance</h3>
+<p>Optimized HTML structure, lazy loading, lightweight CSS, and fast rendering.</p>
+</div>
+
+<div class="card">
+<h3>🔍 SEO</h3>
+<p>Meta tags, keywords, descriptions, semantic HTML, and accessibility support.</p>
+</div>
+
+<div class="card">
+<h3>📱 Responsive</h3>
+<p>Works smoothly on desktop, tablet, and mobile devices.</p>
+</div>
+
+<div class="card">
+<h3>🎨 Animation</h3>
+<p>CSS animations like fade, slide, hover, floating, and transitions improve UI.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="performance">
+
+<h2>Performance Tips</h2>
+
+<ul>
+
+<li>✔ Compress Images</li>
+
+<li>✔ Use Lazy Loading</li>
+
+<li>✔ Minify CSS & JavaScript</li>
+
+<li>✔ Semantic HTML Tags</li>
+
+<li>✔ Accessibility with Alt Text</li>
+
+<li>✔ Mobile Responsive Design</li>
+
+<li>✔ Improve Google Lighthouse Score</li>
+
+</ul>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>Contact Us</h2>
+
+<input type="text" placeholder="Enter Name"><br>
+
+<input type="email" placeholder="Enter Email"><br>
+
+<textarea rows="5" placeholder="Your Message"></textarea><br>
+
+<button onclick="sendMessage()">Submit</button>
+
+</section>
+
+<footer>
+
+<h3>Performance, SEO & Code Quality Demo</h3>
+
+<p>© 2026 All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+function showMessage(){
+
+alert("Welcome to Performance & SEO Demo Project");
+
+}
+
+function sendMessage(){
+
+alert("Thank you for contacting us!");
+
+}
+
+</script>
+
+</body>
+</html>
